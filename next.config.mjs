@@ -1,12 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  reactStrictMode: true,
-  experimental: {
-    optimizePackageImports: [
-      "@headlessui/react",
-      "@heroicons/react/20/solid"
-    ]
-  }
+  reactStrictMode: true
 };
 
 export default nextConfig;
