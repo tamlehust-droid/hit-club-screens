@@ -1,0 +1,9 @@
+{
+  "default": {
+    "weekend": [6, 7]
+  },
+  "middle-east": {
+    "countries": ["UAE", "Saudi Arabia", "Qatar"],
+    "weekend": [5, 6]
+  }
+}
